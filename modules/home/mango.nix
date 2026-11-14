@@ -21,9 +21,8 @@
       ];
 
       monitor_rule = [
-        "name:^DP-1$,width:1920,height:1080,refresh:60,x:0,y:0,scale:1"
-        "name:^HDMI-A-1$"
         "name:^eDP-1$,scale:2"
+        "name:.*"
       ];
       xwayland_ignore_scale = 1;
 

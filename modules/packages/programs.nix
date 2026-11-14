@@ -2,12 +2,14 @@
   environment.systemPackages = with pkgs; [
     anki
     concord-tui
-    ghostty
-    kitty
     firefox
-    vesktop
+    ghostty
     gthumb
-    sioyek
+    jetbrains.idea
+    kitty
+    localsend
     signal-desktop
+    sioyek
+    vesktop
   ];
 }
