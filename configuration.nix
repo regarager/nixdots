@@ -4,7 +4,6 @@
   imports = [
     ./hardware-configuration.nix
     ./modules/envvars.nix
-    ./modules/docker.nix
     ./modules/fonts.nix
     ./modules/keyd.nix
     ./modules/networking.nix
