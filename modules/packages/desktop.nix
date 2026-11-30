@@ -6,7 +6,8 @@
     mesa
     nwg-displays
     nwg-look
-    msnap
+    wayshot
+    slurp
     brightnessctl
     wl-clipboard
     gruvbox-gtk-theme

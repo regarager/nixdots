@@ -19,6 +19,7 @@
     ./stylix.nix
     ./swayidle.nix
     ./swaylock.nix
+    ./wayshot.nix
     ./waybar.nix
     ./xdg.nix
     ./zoxide.nix

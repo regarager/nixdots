@@ -22,7 +22,6 @@
 
       monitor_rule = [
         "name:^eDP-1$,scale:2"
-        "name:.*"
       ];
       xwayland_ignore_scale = 1;
 
@@ -90,8 +89,7 @@
       layer_rule = [
         "no_animation:1,layer_name:hyprpicker"
         "no_animation:1,no_blur:1,layer_name:selection"
-        "no_animation:1,no_blur:1,layer_name:wayfreeze"
-        "no_animation:1,no_blur:1,layer_name:msnap"
+        "no_animation:1,no_blur:1,layer_name:wayshot"
       ];
 
       focus_on_activate = 0;
@@ -169,9 +167,11 @@
       ];
 
       bindr = [
-        "CTRL+ALT,3,spawn,msnap shot --freeze"
+        "CTRL+ALT,3,spawn,wayshot --clipboard"
         "CTRL+ALT,4,spawn,hyprpicker --autocopy --format=hex --lower"
-        "CTRL+ALT,5,spawn,msnap shot --region --freeze"
+        # NOTE: keep --clipboard before -g; -g takes an optional value and would
+        # otherwise swallow "--clipboard" as its geometry argument.
+        "CTRL+ALT,5,spawn,wayshot -g $(slurp) --clipboard"
       ];
 
       mousebind = [
