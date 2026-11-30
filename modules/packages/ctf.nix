@@ -11,5 +11,6 @@
     radare2
     one_gadget
     burpsuite
+    remmina
   ];
 }

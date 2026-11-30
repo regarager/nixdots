@@ -19,6 +19,4 @@
     enable = true;
     useRoutingFeatures = "client";
   };
-
-  environment.etc.hosts.mode = "0700"; # makes /etc/hosts writable
 }
