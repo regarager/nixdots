@@ -3,8 +3,6 @@
     enable = true;
 
     settings = {
-      # command = "${config.home.homeDirectory}/.config/tmux/start.sh";
-
       font-family = "Maple Mono NF";
       font-size = 10;
       font-feature = "-calt";
