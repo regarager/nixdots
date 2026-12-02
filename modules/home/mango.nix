@@ -169,9 +169,7 @@
       bindr = [
         "CTRL+ALT,3,spawn,wayshot --clipboard"
         "CTRL+ALT,4,spawn,hyprpicker --autocopy --format=hex --lower"
-        # NOTE: keep --clipboard before -g; -g takes an optional value and would
-        # otherwise swallow "--clipboard" as its geometry argument.
-        "CTRL+ALT,5,spawn,wayshot -g $(slurp) --clipboard"
+        "CTRL+ALT,5,spawn,wayshot -g \"$(slurp)\" --clipboard"
       ];
 
       mousebind = [
@@ -185,8 +183,6 @@
         "swaybg -i ~/.config/wallpaper.jpg -m fill"
         "mako"
         "waybar"
-        # export the wayland socket to the systemd user manager, then (re)start
-        # swayidle so its ConditionEnvironment=WAYLAND_DISPLAY is satisfied
         "systemctl --user import-environment WAYLAND_DISPLAY XDG_CURRENT_DESKTOP"
         "systemctl --user restart swayidle.service"
       ];
