@@ -1,6 +1,4 @@
 {pkgs, ...}: {
-  nix.settings.experimental-features = ["nix-command" "flakes"];
-
   imports = [
     ./hardware-configuration.nix
     ./modules/envvars.nix
@@ -78,9 +76,13 @@
   };
 
   nix.settings = {
-    cores = 0;
-    max-jobs = "auto";
     auto-optimise-store = true;
+    cores = 0;
+    experimental-features = ["nix-command" "flakes"];
+    max-jobs = "auto";
+    substituters = ["https://nix-community.cachix.org"];
+    trusted-substituters = ["https://nix-community.cachix.org"];
+    trusted-users = ["root" "@wheel"];
   };
 
   # https://nixos.org/manual/nixos/stable/#sec-upgrading
