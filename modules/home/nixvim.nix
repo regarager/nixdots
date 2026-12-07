@@ -129,7 +129,7 @@
           clangd.enable = true;
           lua_ls.enable = true;
           nixd.enable = true;
-          pyright.enable = true;
+          ty.enable = true;
           rust_analyzer.enable = true;
           rust_analyzer.installRustc = true;
           rust_analyzer.installCargo = true;

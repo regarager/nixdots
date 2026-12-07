@@ -35,6 +35,8 @@
       allow_tearing = 0;
 
       tag_rule = ["id:*,layout_name:tile"];
+      circle_layout = "tile,monocle";
+      monocle_tab_mode = 0;
       new_is_master = 0;
       default_master_factor = 0.54;
       default_master_count = 1;
@@ -125,6 +127,7 @@
         "SUPER,space,spawn_shell,pidof fuzzel || fuzzel"
         "SUPER,backspace,spawn,fuzzel-power-menu"
         "SUPER,p,togglemaximizescreen"
+        "SUPER,z,switch_layout"
 
         "SUPER,h,focusdir,left"
         "SUPER,l,focusdir,right"

@@ -81,8 +81,7 @@
     experimental-features = ["nix-command" "flakes"];
     max-jobs = "auto";
     substituters = ["https://nix-community.cachix.org"];
-    trusted-substituters = ["https://nix-community.cachix.org"];
-    trusted-users = ["root" "@wheel"];
+    trusted-public-keys = ["nix-community.cachix.org-1:mB9FSh9qf2dCimDSUo8Zy7bkq5CX+/rkCWyvRCYg3Fs="];
   };
 
   # https://nixos.org/manual/nixos/stable/#sec-upgrading
